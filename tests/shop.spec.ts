@@ -1,7 +1,7 @@
 //New test para tienda online
 import { test, expect } from '@playwright/test';
 
-//Pseudo código
+//Pseudocódigo
 //1. Acceder a la url de la tienda online
 test('Agregar producto al carrito desde la tienda online', async ({ page }) => {
     await page.goto('https://automationexercise.com/');
